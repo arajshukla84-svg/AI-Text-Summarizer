@@ -1,0 +1,299 @@
+/* ===========================
+   RESET
+=========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+/* ===========================
+   DARK THEME
+=========================== */
+
+body.dark {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+/* ===========================
+   LIGHT THEME
+=========================== */
+
+body.light {
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  color: #111827;
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.app {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  transition: all 0.4s ease;
+}
+
+body.dark .app {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+body.light .app {
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ===========================
+   TOP BAR
+=========================== */
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.top-bar h1 {
+  font-size: 36px;
+}
+
+body.dark h1 {
+  color: white;
+}
+
+body.light h1 {
+  color: #111827;
+}
+
+/* ===========================
+   THEME BUTTON
+=========================== */
+
+.theme-toggle {
+  flex: unset;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+body.dark .theme-toggle {
+  background: #facc15;
+  color: black;
+}
+
+body.dark .theme-toggle:hover {
+  background: #fde047;
+}
+
+body.light .theme-toggle {
+  background: #1e293b;
+  color: white;
+}
+
+body.light .theme-toggle:hover {
+  background: #334155;
+}
+
+/* ===========================
+   SUBTITLE
+=========================== */
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+body.dark .subtitle {
+  color: #e5e7eb;
+}
+
+body.light .subtitle {
+  color: #374151;
+}
+
+/* ===========================
+   TEXTAREA
+=========================== */
+
+textarea {
+  width: 100%;
+  height: 220px;
+  padding: 18px;
+  font-size: 16px;
+  border-radius: 12px;
+  resize: none;
+  outline: none;
+  transition: 0.3s;
+}
+
+body.dark textarea {
+  background: rgba(255,255,255,0.95);
+  color: #111827;
+  border: none;
+}
+
+body.light textarea {
+  background: white;
+  border: 2px solid #cbd5e1;
+  color: #111827;
+}
+
+textarea:focus {
+  border-color: #2563eb;
+}
+
+/* ===========================
+   COUNTER
+=========================== */
+
+.counter {
+  margin-top: 12px;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+body.dark .counter {
+  color: white;
+}
+
+body.light .counter {
+  color: #1f2937;
+}
+
+/* ===========================
+   MAIN BUTTONS
+=========================== */
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+button {
+  flex: 1;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:first-child {
+  background: #22c55e;
+  color: white;
+}
+
+button:first-child:hover {
+  background: #16a34a;
+}
+
+.clear-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
+
+.summary-box{
+  margin-top:30px;
+  padding:25px;
+  border-radius:15px;
+  transition:all .3s ease;
+}
+body.dark .summary-box{
+  background:#ffffff;
+  color:#111827;
+}
+body.light .summary-box{
+  background:#f8fafc;
+  color:#111827;
+  border:1px solid #dbe4ee;
+}
+.summary-box h2{
+  margin-bottom:15px;
+}
+.summary-box p{
+  line-height:1.8;
+  white-space:pre-wrap;
+}
+.summary-actions{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+}
+.copy-btn,.download-btn{
+  flex:1;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  padding:14px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.3s;
+}
+.copy-btn{
+  background:linear-gradient(135deg,#2563eb,#1d4ed8);
+}
+.copy-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+.download-btn{
+  background:linear-gradient(135deg,#10b981,#059669);
+}
+.download-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(16,185,129,.35);
+}
+button:disabled{
+  opacity:.7;
+  cursor:not-allowed;
+}
+@media (max-width:768px){
+  .top-bar{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+  }
+  .buttons,
+  .summary-actions{
+    flex-direction:column;
+  }
+  .app{
+    padding:20px;
+  }
+  .top-bar h1{
+    font-size:30px;
+  }
+}
